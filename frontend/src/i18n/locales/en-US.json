@@ -167,7 +167,26 @@
     "rule": "Rule",
     "rules": "Rules",
     "url": "URL",
-    "via": "Via"
+    "via": "Via",
+    "action": {
+      "block": "Blocked",
+      "modify": "Modified",
+      "redirect": "Redirected"
+    },
+    "actionLabel": "Action",
+    "all": "All",
+    "blocked": "Blocked",
+    "clear": "Clear history",
+    "modified": "Modified",
+    "noMatchingRules": "No matching filter rules were reported.",
+    "noResults": "No requests match your search.",
+    "redirected": "Redirected",
+    "requestCounts": "Request counts",
+    "search": "Search requests",
+    "searchPlaceholder": "Search URL, process, filter or rule…",
+    "showing": "Showing {{visible}} of {{total}} requests",
+    "total": "Total",
+    "unknownProcess": "Unknown process"
   },
   "rules": {
     "help": "Help",
